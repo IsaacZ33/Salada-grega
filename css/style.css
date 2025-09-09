@@ -1,0 +1,72 @@
+/*estilos gerais*/
+.recipe-image{
+    width: 300px;
+}
+/*reset css*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+}
+body{
+    line-height: 1;
+    font-family: sans-serif;
+}
+ol, ul{
+    list-style: none;
+}
+img, video{
+    max-width: 100%;
+    height: auto;
+}
+
+/*Espaço para o card*/
+body{
+    font-family: 'Georgia', serif; /*fonte mais elegante para receita*/
+    background-color: #b5ffb5; /*tom de cinza suave para o fundo*/
+    color:#333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* 3 Estilizar o card da receita */
+.recipe-card{
+    width: 400px; /*largura do card*/
+    background-color: #fff; /*fundo branco do card*/
+    border-radius: 15px; /*borda arredondada*/
+    box-shadow: 0 8px 15px rgba(0,0,0,0.8);
+    overflow: hidden; /*não deixa os elementos internos transbordarem ao cortar todo filho que estiver vazando para fora*/
+}
+
+/* 4 estilizar a imagem */
+.recipe-image{
+    width: 100%; /*imagem vai ocupar a largura de todo o card*/
+    display: block;/*remove o espaço abaixo da imagem*/
+}
+
+/* 5 estilizar o conteúdo da receita */
+.recipe-content{
+    padding: 25px;
+}
+
+/* 6 estilizar o título da receita */
+.recipe-title{
+    font-size: 1.5rem; /*1rem = 8, tamanho real é 24px. Tamanho maior para o título*/
+    margin-bottom: 15px; /*espaço abaixo do título*/
+    margin-top: 0; /*nenhum espaço acima do título*/
+    color: #27ae60
+}
+
+/* 7 estilizar a descrição da receita*/
+
+.recipe-description{
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #666
+}
